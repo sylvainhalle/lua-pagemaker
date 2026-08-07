@@ -15,7 +15,7 @@
 \graphicspath{{images/}}
 \RequirePackage[x11names]{xcolor}
 \RequirePackage{fancyhdr}
-\RequirePackage{flowfram}
+\RequirePackage{flowfram}[=v1.18]
 \RequirePackage[papersize={7.88in,10.5in},top=0.75in,bottom=1in,inner=0.5in,outer=0.5in,twoside]{geometry}
 \RequirePackage{tcolorbox}
 \RequirePackage{xparse}

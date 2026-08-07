@@ -4,9 +4,13 @@
 \subtitle{But buyer Qualcomm says it's committed to open source}
 \author{Matthew S.\ Smith}
 
+\makeatletter
+\typeout{TITLE BEFORE BEGIN = \meaning\@title}
+\makeatother
 \begin{document}
-
-\input boxes
+\makeatletter
+\typeout{TITLE AFTER BEGIN = \meaning\@title}
+\makeatother
 
 \firstletter{O}{n 7 October,} the open-source hardware community woke up to surprising news: Qualcomm, the tech giant behind the Snapdragon chips found in billions of smartphones, tablets, and laptops worldwide, had acquired Arduino, an Italian hardware company known for its open-source microcontrollers and educational electronics starter kits.
 
