@@ -251,7 +251,7 @@ local function columnswith(page, columns, boxes, borders)
     local w   = col.x2 - col.x1
     local h   = col.y2 - col.y1
     local pad = config.colsep / 2
-
+    print("COLUMN: "..string.format("pg%dcol%d", page, c))
     flowframe(string.format("pg%dcol%d", page, c),
               page, col.x1, col.y1, w, h)
 

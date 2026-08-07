@@ -124,7 +124,7 @@
 \noindent}
 
 %% Load layout
-\directlua{dofile("layout.lua")}
+\directlua{require("layout")}
 \AtBeginDocument{
 \input boxes
 }
